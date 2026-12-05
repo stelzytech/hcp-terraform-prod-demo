@@ -1,5 +1,5 @@
 variable "environment" {
   description = "the environment deployed"
   type = string
-  default = "production"
+  default = "my_prod_env."
 }
