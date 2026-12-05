@@ -4,6 +4,6 @@ terraform {
 resource "terraform_data" "demo" {
   input = {
     environment = var.environment 
-    message = "Hello from HCP terraform Prod"
+    message = "my first automatic HCP terraform vcs run"
   }
 }
